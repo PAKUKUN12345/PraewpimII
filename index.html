@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วิทยาการคำนวณและออกแบบเทคโนโลยี - โรงเรียนอุตรดิตถ์ดรุณี</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo-container">
+                <!-- Using the generated logo image -->
+                <img src="C:/Users/MSI NB/.gemini/antigravity/brain/2bc47a29-bad6-42b8-83d1-4181646dcbcc/uttaradit_darunee_cs_logo_1772129119131.png"
+                    alt="โลโก้โรงเรียนอุตรดิตถ์ดรุณี" class="logo">
+                <div class="site-title">
+                    <h1>วิทยาการคำนวณและออกแบบเทคโนโลยี</h1>
+                    <h2>โรงเรียนอุตรดิตถ์ดรุณี</h2>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <nav class="main-nav" id="main-nav">
+            <ul>
+                <li><a href="#" class="nav-link active" data-target="teachers"><i class="fas fa-chalkboard-teacher"></i>
+                        ครูผู้สอนประจำวิชา</a></li>
+                <li><a href="#" class="nav-link" data-target="units"><i class="fas fa-book-open"></i>
+                        หน่วยการเรียนรู้แต่ละบท</a></li>
+                <li><a href="#" class="nav-link" data-target="quizzes"><i class="fas fa-tasks"></i> แบบทดสอบ</a></li>
+                <li><a href="#" class="nav-link" data-target="awards"><i class="fas fa-trophy"></i>
+                        รางวัลการประกวดโครงงาน</a></li>
+                <li><a href="#" class="nav-link" data-target="news"><i class="fas fa-bullhorn"></i>
+                        ข่าวประชาสัมพันธ์</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Section: Teachers -->
+        <section id="teachers" class="content-section active">
+            <div class="section-header">
+                <h2>บุคลากรและครูผู้สอนประจำวิชา</h2>
+                <p>ทำความรู้จักกับคณะครูอาจารย์ผู้ทรงคุณวุฒิ</p>
+                <div class="header-line"></div>
+            </div>
+            <div class="card-grid">
+                <div class="card teacher-card">
+                    <div class="card-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>ครู ก.</h3>
+                    <p>หัวหน้ากลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</p>
+                </div>
+                <!-- Additional teacher cards can be added here -->
+                <div class="card teacher-card">
+                    <div class="card-icon"><i class="fas fa-user"></i></div>
+                    <h3>ครู ข.</h3>
+                    <p>ครูผู้สอนประจำวิชา วิทยาการคำนวณ</p>
+                </div>
+                <div class="card teacher-card">
+                    <div class="card-icon"><i class="fas fa-user"></i></div>
+                    <h3>ครู ค.</h3>
+                    <p>ครูผู้สอนประจำวิชา การออกแบบและเทคโนโลยี</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Learning Units -->
+        <section id="units" class="content-section">
+            <div class="section-header">
+                <h2>หน่วยการเรียนรู้แต่ละบท</h2>
+                <p>เนื้อหารายวิชาที่ครอบคลุมและทันสมัย</p>
+                <div class="header-line"></div>
+            </div>
+            <div class="unit-list">
+                <div class="unit-item card">
+                    <div class="unit-number">1</div>
+                    <div class="unit-content">
+                        <h3>การคิดเชิงคำนวณ (Computational Thinking)</h3>
+                        <p>เรียนรู้กระบวนการแก้ปัญหาแบบมีลำดับขั้นตอน การแยกส่วนประกอบ และการหารูปแบบ</p>
+                        <button class="btn-primary unit-link" data-target="unit-detail-1">เข้าสู่บทเรียน <i
+                                class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="unit-item card">
+                    <div class="unit-number">2</div>
+                    <div class="unit-content">
+                        <h3>การออกแบบและการเขียนโปรแกรม (Programming)</h3>
+                        <p>พื้นฐานการเขียนโปรแกรมด้วยภาษา Python และการประยุกต์ใช้งาน</p>
+                        <button class="btn-primary unit-link" data-target="unit-detail-2">เข้าสู่บทเรียน <i
+                                class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="unit-item card">
+                    <div class="unit-number">3</div>
+                    <div class="unit-content">
+                        <h3>การจัดการข้อมูลและสารสนเทศ (Data Management)</h3>
+                        <p>การรวบรวม ประมวลผล และวิเคราะห์ข้อมูลเพื่อสร้างเป็นสารสนเทศ</p>
+                        <button class="btn-primary unit-link" data-target="unit-detail-3">เข้าสู่บทเรียน <i
+                                class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="unit-item card">
+                    <div class="unit-number">4</div>
+                    <div class="unit-content">
+                        <h3>เทคโนโลยีกับการใช้ชีวิต (Technology in Real Life)</h3>
+                        <p>การรู้เท่าทันสื่อดิจิทัล สิทธิ หน้าที่ และจริยธรรมในการใช้เทคโนโลยี</p>
+                        <button class="btn-primary unit-link" data-target="unit-detail-4">เข้าสู่บทเรียน <i
+                                class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Unit 1 -->
+        <section id="unit-detail-1" class="content-section">
+            <button class="btn-secondary back-btn" data-target="units"><i class="fas fa-arrow-left"></i>
+                ย้อนกลับไปหน้ารวมบทเรียน</button>
+            <div class="section-header" style="margin-top: 2rem;">
+                <h2>บทที่ 1: การคิดเชิงคำนวณ (Computational Thinking)</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="unit-detail-content card">
+                <h3>แนวคิดเชิงคำนวณคืออะไร?</h3>
+                <p>การคิดเชิงคำนวณ (Computational Thinking) กระบวนการแก้ปัญหาในหลากหลายลักษณะ เช่น การจัดลำดับเชิงตรรกะ
+                    การวิเคราะห์ข้อมูล และการสร้างสรรค์วิธีแก้ปัญหาไปทีละขั้นทีละตอน (หรือที่เรียกว่าอัลกอริทึม)</p>
+                <div class="content-grid">
+                    <div class="info-box">
+                        <i class="fas fa-th-large"></i>
+                        <h4>1. Decomposition</h4>
+                        <p>การแยกส่วนประกอบของปัญหา</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <h4>2. Pattern Recognition</h4>
+                        <p>การหารูปแบบของปัญหา</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-filter"></i>
+                        <h4>3. Abstraction</h4>
+                        <p>การคิดเชิงนามธรรม</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-code-branch"></i>
+                        <h4>4. Algorithm Design</h4>
+                        <p>การออกแบบอัลกอริทึม</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Unit 2 -->
+        <section id="unit-detail-2" class="content-section">
+            <button class="btn-secondary back-btn" data-target="units"><i class="fas fa-arrow-left"></i>
+                ย้อนกลับไปหน้ารวมบทเรียน</button>
+            <div class="section-header" style="margin-top: 2rem;">
+                <h2>บทที่ 2: การออกแบบและเขียนโปรแกรมเบื้องต้น</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="unit-detail-content card">
+                <h3>พื้นฐานภาษา Python</h3>
+                <p>ไพทอน (Python) เป็นภาษาโปรแกรมคอมพิวเตอร์ระดับสูงที่ใช้งานอย่างแพร่หลาย
+                    เหมาะสำหรับการเริ่มต้นเขียนโปรแกรมเนื่องจากมีไวยากรณ์ (Syntax) ที่อ่านง่ายและคล้ายกับภาษาอังกฤษ</p>
+                <ul class="lesson-list">
+                    <li><i class="fas fa-check-circle"></i> รู้จักกับตัวแปรและชนิดข้อมูล (Data Types)</li>
+                    <li><i class="fas fa-check-circle"></i> การใช้งานตัวดำเนินการทางคณิตศาสตร์และตรรกะ</li>
+                    <li><i class="fas fa-check-circle"></i> คำสั่งเงื่อนไข (If-Else Statements)</li>
+                    <li><i class="fas fa-check-circle"></i> คำสั่งทำซ้ำ (Loops - For, While)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Detailed Unit 3 -->
+        <section id="unit-detail-3" class="content-section">
+            <button class="btn-secondary back-btn" data-target="units"><i class="fas fa-arrow-left"></i>
+                ย้อนกลับไปหน้ารวมบทเรียน</button>
+            <div class="section-header" style="margin-top: 2rem;">
+                <h2>บทที่ 3: ระบบคอมพิวเตอร์และเทคโนโลยีการสื่อสาร</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="unit-detail-content card">
+                <h3>องค์ประกอบหลักของระบบคอมพิวเตอร์</h3>
+                <p>ระบบคอมพิวเตอร์ประกอบด้วย ฮาร์ดแวร์ ซอฟต์แวร์ ข้อมูล และบุคลากร</p>
+                <div class="column-layout">
+                    <div class="card detail-subcard">
+                        <i class="fas fa-hdd"
+                            style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h4>ฮาร์ดแวร์ (Hardware)</h4>
+                        <p>หน่วยรับข้อมูล, หน่วยประมวลผลกลาง (CPU), หน่วยความจำ, และหน่วยแสดงผล</p>
+                    </div>
+                    <div class="card detail-subcard">
+                        <i class="fas fa-network-wired"
+                            style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h4>เทคโนโลยีการสื่อสาร</h4>
+                        <p>เครือข่ายแลน (LAN), เครือข่ายอินเทอร์เน็ต, และโพรโทคอลที่ใช้ในการสื่อสารข้อมูล</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Unit 4 -->
+        <section id="unit-detail-4" class="content-section">
+            <button class="btn-secondary back-btn" data-target="units"><i class="fas fa-arrow-left"></i>
+                ย้อนกลับไปหน้ารวมบทเรียน</button>
+            <div class="section-header" style="margin-top: 2rem;">
+                <h2>บทที่ 4: การใช้เทคโนโลยีสารสนเทศอย่างปลอดภัย</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="unit-detail-content card">
+                <h3>วิถีชีวิตในยุคดิจิทัล (Digital Citizenship)</h3>
+                <p>การเป็นพลเมืองดิจิทัลที่ดีต้องมีความรับผิดชอบต่อการใช้เทคโนโลยี เข้าใจสิทธิและหน้าที่ของตนเอง
+                    และปฏิบัติตามกฎหมายและจริยธรรม</p>
+                <ul class="lesson-list">
+                    <li><i class="fas fa-shield-alt"></i> การปกป้องข้อมูลส่วนบุคคล (Privacy)</li>
+                    <li><i class="fas fa-balance-scale"></i> ลิขสิทธิ์และทรัพย์สินทางปัญญา (Copyright/IP)</li>
+                    <li><i class="fas fa-user-shield"></i> ภัยคุกคามทางไซเบอร์และการป้องกันตนเอง</li>
+                    <li><i class="fas fa-comment-slash"></i> การระรานทางไซเบอร์ (Cyberbullying)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section: Quizzes -->
+        <section id="quizzes" class="content-section">
+            <div class="section-header">
+                <h2>แบบทดสอบและประเมินผล</h2>
+                <p>ทดสอบความรู้ความเข้าใจในแต่ละหน่วยการเรียนรู้</p>
+                <div class="header-line"></div>
+            </div>
+            <div class="card-grid">
+                <div class="quiz-card card">
+                    <div class="quiz-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>แบบทดสอบหน่วยที่ 1</h3>
+                    <p>การคิดเชิงคำนวณ (10 ข้อ)</p>
+                    <button class="btn-primary btn-full quiz-link" data-target="quiz-detail-1">เริ่มทำแบบทดสอบ</button>
+                </div>
+                <div class="quiz-card card">
+                    <div class="quiz-icon"><i class="fas fa-code"></i></div>
+                    <h3>แบบทดสอบหน่วยที่ 2</h3>
+                    <p>การออกแบบและการเขียนโปรแกรม (15 ข้อ)</p>
+                    <button class="btn-primary btn-full quiz-link" data-target="quiz-detail-2">เริ่มทำแบบทดสอบ</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Quiz 1 -->
+        <section id="quiz-detail-1" class="content-section">
+            <button class="btn-secondary back-btn" data-target="quizzes"><i class="fas fa-arrow-left"></i>
+                ย้อนกลับไปหน้าแบบทดสอบ</button>
+            <div class="section-header" style="margin-top: 2rem;">
+                <h2>แบบทดสอบหน่วยที่ 1: การคิดเชิงคำนวณ</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="quiz-container card">
+                <form id="quiz-form-1">
+                    <div id="quiz-questions-1"></div>
+                    <button type="submit" class="btn-primary btn-full"
+                        style="margin-top: 2rem; font-size: 1.1rem; padding: 1rem;">ส่งคำตอบ <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+                <div id="quiz-result-1" class="quiz-result hidden"></div>
+            </div>
+        </section>
+
+        <!-- Detailed Quiz 2 -->
+        <section id="quiz-detail-2" class="content-section">
+            <button class="btn-secondary back-btn" data-target="quizzes"><i class="fas fa-arrow-left"></i>
+                ย้อนกลับไปหน้าแบบทดสอบ</button>
+            <div class="section-header" style="margin-top: 2rem;">
+                <h2>แบบทดสอบหน่วยที่ 2: การออกแบบและการเขียนโปรแกรม</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="quiz-container card">
+                <form id="quiz-form-2">
+                    <div id="quiz-questions-2"></div>
+                    <button type="submit" class="btn-primary btn-full"
+                        style="margin-top: 2rem; font-size: 1.1rem; padding: 1rem;">ส่งคำตอบ <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+                <div id="quiz-result-2" class="quiz-result hidden"></div>
+            </div>
+        </section>
+
+        <!-- Section: Awards -->
+        <section id="awards" class="content-section">
+            <div class="section-header">
+                <h2>รางวัลการประกวดโครงงาน</h2>
+                <p>ความสำเร็จและความภาคภูมิใจของนักเรียน</p>
+                <div class="header-line"></div>
+            </div>
+            <div class="awards-gallery column-layout">
+                <div class="award-card card">
+                    <div class="award-image placeholder-img">
+                        <i class="fas fa-medal gold"></i>
+                    </div>
+                    <div class="award-info">
+                        <h3>รางวัลชนะเลิศ เหรียญทอง</h3>
+                        <p class="award-event">การแข่งขันโครงงานคอมพิวเตอร์ ระดับเขตพื้นที่การศึกษา ปี 2566</p>
+                        <p class="award-desc">โครงงาน: ระบบรดน้ำต้นไม้อัจฉริยะผ่าน IoT</p>
+                    </div>
+                </div>
+                <div class="award-card card">
+                    <div class="award-image placeholder-img">
+                        <i class="fas fa-medal silver"></i>
+                    </div>
+                    <div class="award-info">
+                        <h3>รางวัลรองชนะเลิศอันดับ 1</h3>
+                        <p class="award-event">การประกวดนวัตกรรมเทคโนโลยี ระดับภาคเหนือ</p>
+                        <p class="award-desc">โครงงาน: แอปพลิเคชันคัดแยกขยะด้วย AI</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Public Relations -->
+        <section id="news" class="content-section">
+            <div class="section-header">
+                <h2>ข่าวประชาสัมพันธ์</h2>
+                <p>อัปเดตข้อมูลข่าวสารและกิจกรรมล่าสุดของรายวิชา</p>
+                <div class="header-line"></div>
+            </div>
+            <div class="news-grid">
+                <article class="news-card card">
+                    <div class="news-date">15 ก.พ. 2567</div>
+                    <h3>เปิดรับสมัครชุมนุมวิทยาการคอมพิวเตอร์</h3>
+                    <p>ขอเชิญชวนนักเรียนที่สนใจเข้าร่วมชุมนุมวิทยาการคอมพิวเตอร์ ประจำปีการศึกษา 2567
+                        เพื่อเรียนรู้การเขียนโปรแกรมและการสร้างนวัตกรรม...</p>
+                    <a href="#" class="read-more">อ่านเพิ่มเติม <i class="fas fa-angle-right"></i></a>
+                </article>
+                <article class="news-card card">
+                    <div class="news-date">10 ม.ค. 2567</div>
+                    <h3>กิจกรรมอบรม AI สำหรับการศึกษา</h3>
+                    <p>ภาพบรรยากาศการจัดกิจกรรมอบรมการใช้งานปัญญาประดิษฐ์เพื่อการศึกษาสำหรับนักเรียนชั้นมัธยมศึกษาตอนปลาย...
+                    </p>
+                    <a href="#" class="read-more">อ่านเพิ่มเติม <i class="fas fa-angle-right"></i></a>
+                </article>
+                <article class="news-card card">
+                    <div class="news-date">5 ธ.ค. 2566</div>
+                    <h3>ประกาศผลการสอบกลางภาค</h3>
+                    <p>นักเรียนสามารถตรวจสอบผลคะแนนการสอบกลางภาครายวิชาวิทยาการคำนวณและออกแบบเทคโนโลยีได้ที่ระบบสารสนเทศของโรงเรียน...
+                    </p>
+                    <a href="#" class="read-more">อ่านเพิ่มเติม <i class="fas fa-angle-right"></i></a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</h3>
+                <p>โรงเรียนอุตรดิตถ์ดรุณี อำเภอเมือง จังหวัดอุตรดิตถ์</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fas fa-globe"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 รายวิชาวิทยาการคำนวณและออกแบบเทคโนโลยี โรงเรียนอุตรดิตถ์ดรุณี. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
